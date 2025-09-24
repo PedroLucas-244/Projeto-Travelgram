@@ -1,0 +1,48 @@
+body{
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a{
+    color: var(--text-color-secondary);
+}
+
+nav a:hover{
+    color: var(--brand-color);
+    text-decoration: underline;
+}
+
+nav #logo{
+    margin: 24px 0px 24px 32px;
+}
+
+nav #primary-menu{
+    display: flex;
+    gap: 24px;
+    margin: 20px 32px 20px 0px;
+    align-items: center;
+    padding-block: 8px;
+}
+
+
+nav #primary-menu li a #search-icon{
+    height: 24px;
+    width: 24px;
+}
+
+
+nav #primary-menu li a img{
+    height: 40px;
+    width: 40px;
+    align-self: center;
+}
+
+.bg-surface-color{
+    background-color: var(--surface-color);
+}
