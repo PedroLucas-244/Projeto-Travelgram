@@ -24,22 +24,22 @@ nav #logo{
 
 nav #primary-menu{
     display: flex;
-    gap: 24px;
-    margin: 20px 32px 20px 0px;
+    gap: 1.5rem;
+    margin: 1.25rem 2rem 1.25rem 0rem;
     align-items: center;
-    padding-block: 8px;
+    padding-block: .5rem;
 }
 
 
 nav #primary-menu li a #search-icon{
-    height: 24px;
-    width: 24px;
+    height: 1.5rem;
+    width: 1.5rem;
 }
 
 
 nav #primary-menu li a img{
-    height: 40px;
-    width: 40px;
+    height: 2.5rem;
+    width: 2.5rem;
     align-self: center;
 }
 
@@ -48,7 +48,7 @@ nav #primary-menu li a img{
 }
 
 header{
-    padding-block: 32px;
+    padding-block: 2rem;
 }
 
  header .container{
@@ -59,49 +59,49 @@ header{
 
 #profile{
     display: flex;
-    gap: 32px;
-    padding-left: 32px;
+    gap: 2rem;
+    padding-left: 2rem;
 }
 
 #profile img{
-    width: 176px;
-    height: 176px;
+    width: 11rem;
+    height: 11rem;
     object-fit: cover;
     border-radius: 50%;
 }
 
 #profile #profile-description{
-    max-width: 384px;
+    max-width: 24rem;
 }
 
 #profile-description h1{
     color: var(--text-color-primary);
     line-height: 125%;
-    margin-bottom: 8px;
+    margin-bottom: .5rem;
 }
 
 #profile p{
     color: var(--text-color-secondary);
     line-height: 170%;
-    font-size: 14px;
+    font-size: 0.875rem;
 }
 
 #info{
     display: flex;
     flex-direction: column;
-    gap: 16px;
-    width: 280px;
+    gap: 1rem;
+    width: 17.5rem;
 }
 
 #info li{
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: .5rem;
 }
 
 #info li span{
     color: var(--text-color-secondary);
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 170%;
 }
 
@@ -109,30 +109,30 @@ main{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    padding-inline: 32px;
-    gap: 24px;
-    padding-block: 24px;
+    padding-inline: 2rem;
+    gap: 1.5rem;
+    padding-block: 1.5rem;
 }
 
 main img{
-    width: 286px;
-    height: 286px;
+    width: 17.875rem;
+    height: 17.875rem;
 }
 
 footer{
-    padding-inline: 32px;
-    padding-block: 24px;
+    padding-inline: 2rem;
+    padding-block: 1.5rem;
     display: flex;
     justify-content: space-between;
 }
 
 footer div{
     display: flex;
-    gap: 24px;
+    gap: 1.5rem;
 }
 
 footer span{
     color: var(--text-color-secondary);
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 150%;
 }

@@ -1,0 +1,44 @@
+@media (max-width: 900px){
+
+    header #profile{
+        margin-bottom: 2rem;
+
+        & img{
+            height: 7.5rem;
+            width: 7.5rem;
+        }
+    }
+
+    header #info{
+        padding-left: 2rem;
+    }
+
+    header .container, #profile{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 575px){
+      
+    nav #primary-menu li:nth-child(2), #primary-menu li:nth-child(3){
+            display: none;
+    }
+
+}
+
+@media (max-width: 500px){
+    footer{
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 375px){
+    footer div{
+        flex-direction: column;
+        align-items: center;
+        gap: .5rem;
+    }
+}
